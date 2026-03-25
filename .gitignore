@@ -11,11 +11,10 @@ wp-content/uploads/
 # Ignore cache
 wp-content/cache/
 
-# Ignore plugins (optional - remove if you want to track custom plugins)
-wp-content/plugins/
+
 
 # Ignore themes (optional - remove if you want to track your theme)
-wp-content/themes/
+
 
 # Logs
 *.log
