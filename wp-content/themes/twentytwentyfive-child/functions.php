@@ -28,4 +28,9 @@ if ( !function_exists( 'child_theme_configurator_css' ) ):
 endif;
 add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 );
 
-// END ENQUEUE PARENT ACTION
+function custom_text_shortcode() {
+    return '<p>Hello, this is my shortcode output!</p>';
+}
+add_shortcode('my_shortcode', 'custom_text_shortcode');
+
+
